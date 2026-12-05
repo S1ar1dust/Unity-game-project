@@ -1,0 +1,14 @@
+This is a game where you control a pirate ship and your goal is to sink all the enemies ships before they sink you.
+There is power up scattered throughout the map to help you against all the enemies on the map. The power ups are black ball with color pillars around them that rotates. The powers consists of speed up (yellow power up), attack up (red power up), and last additional ammo (orange power up). your controls in the game are "w" and "s" for movement of the ship and mouse to look in direction of travel. "q" and "e" to fire left or right cannons. Last is "r" to change the movement of the ship from full sail for maximum speed, half sail for half speed, and last anchor to stop the ships movement.
+
+Notes for the game
+	Game play features are:
+		- Multiple power ups
+		- Ablility to change the ships movement
+		- To fire cannons from both sides of the ship
+	
+	Current Issues
+		- The cannon controls works but doesn't fire anything yet
+		- The large enemy ships don't move (navmesh agent not work right yet)
+ 		- No invisible wall on islands/formations and map edges to prevent from falling off map or climbing formations
+		- Collisons with objects can lead to jittering or getting stuck of the ship
